@@ -219,3 +219,8 @@ pgdump --help
 pg_dump --help
 pg_dump --clean --create --inserts --username=freecodecamp students > students.psql
 pg_dump --clean --create --inserts --username=freecodecamp students > students.sql
+rm students.psql
+ls --color=auto
+echo "# build-student-database-part-1" >> README.md
+git init
+git add .
