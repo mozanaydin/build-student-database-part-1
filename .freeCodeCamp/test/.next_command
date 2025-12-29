@@ -213,3 +213,4 @@ ls --color=auto
 rm ./students.csv
 __vsc_prompt_cmd_original
 rm ./students_test.csv
+rm ./courses_test.csv
